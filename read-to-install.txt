@@ -1,0 +1,42 @@
+READ THIS – Installation & Startup Instructions
+
+Project Folder Structure:
+- aitpwebsite (root folder)
+  - server (inside aitpwebsite)
+
+Installation Steps:
+
+1. Open TWO terminal windows.
+
+2. Terminal 1 (Frontend):
+   - Navigate to the root project folder:
+     cd aitpwebsite
+   - Run the following commands:
+npm install
+npm install bcrypt
+npm install bcryptjs
+npm install leaflet@1.9.4 react-leaflet@4.2.1
+npm install leaflet leaflet.markercluster
+
+3. Terminal 2 (Backend / Server):
+   - Navigate to the server folder:
+     cd aitpwebsite/server
+   - Run the following commands:
+npm install
+npm install bcrypt
+npm install bcryptjs
+npm install leaflet@1.9.4 react-leaflet@4.2.1
+npm install leaflet leaflet.markercluster
+
+Starting the Application:
+
+4. Terminal 1 (Frontend):
+   - From the root folder (aitpwebsite), run:
+     npm run dev
+
+5. Terminal 2 (Backend / Server):
+   - From the server folder, run:
+     npm start
+
+6. Server Status
+   - Open Browser and visit http://localhost:3000/ for Frontend and http://localhost:4000/ for Backend API Connection.
